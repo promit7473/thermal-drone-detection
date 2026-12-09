@@ -47,7 +47,7 @@ Designed for a maritime drone conducting search-and-rescue or surveillance. The 
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/thermal-drone-detection.git
+git clone https://github.com/promit7473/thermal-drone-detection.git
 cd thermal-drone-detection
 
 # 2. Install dependencies
